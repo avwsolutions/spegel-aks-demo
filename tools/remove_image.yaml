@@ -1,0 +1,8 @@
+apiVersion: eraser.sh/v1
+kind: ImageList
+metadata:
+  name: imagelist
+spec:
+  images:
+    - docker.io/opensearchproject/opensearch:latest
+    - docker.io/opensearchproject/opensearch
