@@ -34,6 +34,16 @@ Review the [Bicep Params](./aks/aks.bicepparam) and start the `create_cluster.sh
 az login
 aks/create_cluster.sh
 ```
+
+## Deploy Kube-Prometheus Stack
+
+here we just deploy a vanilla setup, which is just for the demo. This will include Prometheus and Grafana to enable Observability.
+
+```
+helm upgrade prometheus oci://ghcr.io/prometheus-community/charts/kube-prom
+etheus-stack
+```
+
 # Spegel Setup
 
 This is the code that is used during the setup of Spegel. Here we mainly ae depending on `Helm`.
@@ -130,5 +140,6 @@ Given its straightforward implementation and community support it's a great tool
 Below a snapshot of the **CNCF** registration.
 
 Open the [CNCF Landscape](https://landscape.cncf.io/?item=provisioning--container-registry--spegel) for the current figures.
+
 
 <img src="https://github.com/avwsolutions/spegel-aks-demo/blob/main/images/spegel-cncf.png?raw=true" alt="CNCF Cloud Native Landscape">
